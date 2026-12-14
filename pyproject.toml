@@ -1,0 +1,4 @@
+[project]
+name = "bikut"
+version = "0.1.0"
+description = "Reserved name checks for file paths (python, single file, no dependencies)"
